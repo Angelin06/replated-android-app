@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1078433001913",
+    "project_id": "replated-eb307",
+    "storage_bucket": "replated-eb307.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1078433001913:android:d33fa2f96e1b974430c668",
+        "android_client_info": {
+          "package_name": "com.example.projectreplated"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARZ80B3SpPEKZYzAb0W_eO1rLbGqfcFB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
